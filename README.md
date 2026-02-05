@@ -11,6 +11,13 @@ Prometheus (Port 9090)
 Grafana (Port 3000)
   ↓ queries and visualizes
 ```
+## Demo
+
+### Grafana Dashboard
+![Grafana Dashboard](grafana-dashboard.png)
+
+### Metrics Endpoint
+![Metrics Endpoint](metrics-endpoint.png)
 
 ## Metrics Exposed
 
